@@ -67,19 +67,19 @@ The Residance program aims to create opportunities for leaders and teams to cont
 </br>
 
 ## Affiliated Organizations
-## [Stacks Ventures](http://stacksventures.io/)
-- ### [Stacks Web3 Startup Lab](https://www.web3startuplab.io/)
+### [Stacks Ventures](http://stacksventures.io/)
+- #### [Stacks Web3 Startup Lab](https://www.web3startuplab.io/)
 A 2-month step-by-step bootcamp for startups with 1 on 1 mentorship offering everything founders need to build your team and solid Web3 startup core to get fast tracked to [Stacks Ventures](http://stacksventures.io/) for growth and raising funds.
 
-- ### [Stacks Accelerator](https://stacks.ac/#program)
+- #### [Stacks Accelerator](https://stacks.ac/#program)
 3-month mentorship-driven program for teams building the internet of our future.</br>
 Modeled after the most effective global programs and built by accelerator veterans, the Stacks Accelerator will bring you exactly what you need, when you need it.
 
-## [The Mintery](https://mintery.co/)
+### [The Mintery](https://mintery.co/)
 The Mintery is a place for creatives.</br>
 A mentorship-driven program helping creators launch successful Bitcoin-secured NFTs.</br>
 The Mintery takes what they've learned to help creators get what they deserve, starting with a 30-day NFT-focused program. Enter and succeed in a new economy, the metaverse, where you are fairly rewarded and always in charge.
 
-## [The Bitcoin Odyssey](https://www.okcoin.com/bitcoinodyssey)
+### [The Bitcoin Odyssey](https://www.okcoin.com/bitcoinodyssey)
 Bitcoin, supercharged.
 From DeFi to DAOs, Stacks helps Bitcoin stay at the center of crypto innovation—giving entrepreneurs building on Stacks an edge. The program connects projects with Tier 1 venture capital teams to help mentor, recruit, fundraise, scale, and take new projects to market.
