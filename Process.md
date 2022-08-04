@@ -23,7 +23,7 @@ The Application Review Phase consists of the following steps:
 - Receive informal feedback received from the community on your application via comments on your Github issue.
 - Revise your application based on the feedback you receive.
 - Wait for the formal review and determinations for your funding round to be announced.
-  > For additional details, see [Application Review Phase Schedule](/docs/application-review-phase-schedule.md)
+  > For additional details, see [Application Review Phase Schedule](#application-review-phase-schedule)
 
 </br>
 
@@ -32,7 +32,7 @@ The Application Review Phase consists of the following steps:
 The Onboarding Phase consists of the following steps:
 
 - Project Lead verifies identity using a third-party KYC service.
-- Project Lead (aka appicant) signs contract and a representative from the Stacks Foundation countersigns contract.
+- Project Lead (aka applicant) signs contract and a representative from the Stacks Foundation countersigns contract.
 - Initial Payment disbursed at the conclusion of the Onboarding Phase.
 - Begin work on your project.
 - In total, this process will take 1-3 weeks.
@@ -41,9 +41,9 @@ The Onboarding Phase consists of the following steps:
 
 ## C. Milestone Deliverable Phase
 
-Depending on the size of your project budget you may either skip this step, or repeat it several times (see this [chart] for details), but in general, a Milestone Phase consists of:
+Depending on the size of your project budget you may either skip this step, or repeat it several times see this [chart](#payments) for details, but in general, a Milestone Phase consists of:
 
-- Post a link to the completed work and request a review by commenting on your Github issue.
+- Post a link to the completed work and request a review by commenting on your GitHub issue.
 - Allow the Stacks community an opportunity to review and comment on your work verifying it is done as outlined in the project application.
 - Once it is determined the work matches the approved project application your Milestone Payment will be disbursed.
 - In total, this process will take 1-3 weeks.
@@ -147,4 +147,4 @@ _Applications for projects **over $25k** take between 6-9 weeks to process._
 >
 > If you have questions about a specific project idea, submit an application. This is the best way to get feedback.
 >
-> If you feel you require a 1-on-1 meeting to discuss your project idea, you must first submit an application and request a meeting in the comment section below your project application Github issue. These requests will be accepted on an incredibly rare basis.
+> If you feel you require a 1-on-1 meeting to discuss your project idea, you must first submit an application and request a meeting in the comment section below your project application GitHub issue. These requests will be accepted on an incredibly rare basis.
