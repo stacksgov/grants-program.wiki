@@ -1,29 +1,3 @@
-# Grant Phases & Associated Payments
-- [Grant Phases & Associated Payments](#grant-phases--associated-payments)
-  - [A. Application Review Phase](#a-application-review-phase)
-  - [B. Onboarding Phase](#b-onboarding-phase)
-  - [C. Milestone Deliverable Phase](#c-milestone-deliverable-phase)
-  - [D. Final Deliverable Phase](#d-final-deliverable-phase)
-- [Application Review Phase Schedule](#application-review-phase-schedule)
-  - [Grants under $25k](#grants-under-25k)
-  - [Grants over $25k](#grants-over-25k)
-    - [Application Feedback](#application-feedback)
-- [Milestone & Final Deliverable Delivery Guidelines](#milestone--final-deliverable-delivery-guidelines)
-  - [Submission](#submission)
-  - [Content](#content)
-  - [License](#license)
-  - [Documentation](#documentation)
-  - [Formatted code](#formatted-code)
-  - [Testing Guide](#testing-guide)
-    - [A step-by-step guide demonstrating how your code achieves the milestones](#a-step-by-step-guide-demonstrating-how-your-code-achieves-the-milestones)
-    - [Unit Tests](#unit-tests)
-    - [Integration Tests](#integration-tests)
-    - [Additional Information](#additional-information)
-- [Payments](#payments)
-  - [Payment Quantity, Milestone Quantity, & Payment Sizing](#payment-quantity-milestone-quantity--payment-sizing)
-  - [Payment Notes](#payment-notes)
-
----
 
 ## A. Application Review Phase
 
