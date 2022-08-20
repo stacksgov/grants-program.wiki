@@ -23,7 +23,7 @@ The Onboarding Phase consists of the following steps:
 - In total, this process will take 1-3 weeks.
 #### C. Milestone Phase
 Depending on the size of your project budget you may either skip this step, or repeat it several times (see this [chart] for details), but in general, a Milestone Phase consists of:
-- Post a link to the completed work and request a review by commenting on your Github issue.  
+- Post a link to the completed work and request a review by completing the correct Milestone Issue (affiliated with the Grant Issue) on Github.  
 - Allow the Stacks community an opportunity to review and comment on your work verifying it is done as outlined in the project application.  
 - Once it is determined the work matches the approved project application your Milestone Payment will be disbursed. 
 - In total, this process will take 1-3 weeks.
