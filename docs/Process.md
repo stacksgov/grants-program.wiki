@@ -45,14 +45,7 @@ Please note:
 - Applications may be rejected during any Section of the Application Review Phase. 
 - Applications will only be approved during the final Section of the Application Review Phase.
 
-
-<br/>
-
-<p align="center">
-<img src="https://github.com/stacksgov/Stacks-Grant-Launchpad/blob/master/docs/assets/images/timeline.png" style="width:1300px";>
-</p>
-
-<br/>
+![TIMELINE](https://user-images.githubusercontent.com/94402722/187682761-9e83fe3c-78a6-425c-98c2-b39c4f5adfab.png)
 
 | **Application Cohort** | **A** Date | **B** Date  | **C** Date | **D** Date  | 
 | :--: | :--:| :--:| :--:| :--:| 
