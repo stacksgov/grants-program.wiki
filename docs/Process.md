@@ -31,7 +31,7 @@ Depending on the size of your project budget you may either skip this step, or r
 The Final Deliverable Phase works just like a Milestone Phase. At the conclusion of this phase you will be awarded your final payment.
   
 <br/>
-> 
+
 ### Application Review Phase Schedule
 ---
 Applications are reviewed in **Cohorts**. Each Cohort consists of four **Sections**:
@@ -63,7 +63,7 @@ Please note:
 | **Cohort: 22**     | 1/7/2023 | 3/10/2023 | 3/11/2023 | 3/31/2023 
 
 <br/>
-> 
+
 ## Continue to:
 ---
 [Grant Application Guidelines](https://github.com/stacksgov/Stacks-Grant-Launchpad/wiki/Grant-Aplication-Guidelines)
