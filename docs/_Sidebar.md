@@ -6,7 +6,7 @@
     - [C. Milestone Deliverable Phase](https://github.com/stacksgov/Stacks-Grant-Launchpad/wiki/Process#c-milestone-phase)
     - [D. Final Deliverable Phase](Process#d-final-deliverable-phase)
     - [Application Review Phase Schedule](https://github.com/stacksgov/Stacks-Grant-Launchpad/wiki/Process#application-review-phase-schedule)
-- [Applicant & Payment Considerations](Process#payments)
+- [Applicant & Payment Considerations](https://github.com/stacksgov/Stacks-Grant-Launchpad/wiki/Applicant-&-Payment-Considerations)
   - [Applicant Responsibilities](url)
   - [Payment Quantity, Milestone Quantity, & Payment Sizing](Process#payment-quantity-milestone-quantity--payment-sizing)
   - [Payment Notes](Process#payment-notes)
