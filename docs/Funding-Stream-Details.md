@@ -156,4 +156,4 @@ https://clarity-lang.org/universe
 
 </br>
 
-Continue to [Frequently Asked Questsions](Frequently-Asked-Questsions)
+Continue to [Stacks Foundation Grants Program Terms and Conditions](https://github.com/stacksgov/Stacks-Grant-Launchpad/wiki/Terms-and-Conditions)
