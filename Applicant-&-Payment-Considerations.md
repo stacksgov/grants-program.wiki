@@ -20,13 +20,12 @@ When you submit an application for a grant, you are considered the Applicant. Be
 | $100k to $149,999                                  |           6            |            4             |                       16.6% |
 | $150k to $250k                                     |           8            |            6             |                       12.5% |
 | Residents, Chapters, Direct Investments over $250k |           12           |            10            |                        8.3% |
-|
 
 ### Payment Notes
 
 1. Please note that while the total grant budget is requested for in U.S. Dollars (USD) all payments (*without exception*) are made in Stacks (STX).
-2. The quantity of STX disbursed with each payment is calculated using a 7-day trailing average from the time each payment is approved. Quantities can be confirmed [here](https://grants.stacks.org/stacks-payment-converter)
-3. All payments are disbursed at the successful **conclusion** of each grant phase, as outlined [here](#a-application-review-phase).
+2. The quantity of STX disbursed with each payment is calculated using a 7-day trailing average from the time each payment is approved. Quantities can be confirmed [here](https://grants.stacks.org/stacks-payment-converter).
+3. All payments are disbursed at the successful **conclusion** of each grant phase, as outlined [here](https://github.com/stacksgov/Stacks-Grant-Launchpad/wiki/Process#a-application-review-phase).
 4. All payments will be disbursed within **20 days** of each successfully completed grant phase.
 
 </br>
