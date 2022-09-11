@@ -62,5 +62,5 @@ Please note:
 | **Cohort: 21**     | 11/5/30/2022 | 1/6/2023 | 1/7/2023 | 1/27/2023 
 | **Cohort: 22**     | 1/7/2023 | 3/10/2023 | 3/11/2023 | 3/31/2023 
 
-
-Continue to [Applicant & Payment Considerations](https://github.com/stacksgov/Stacks-Grant-Launchpad/wiki/Applicant-&-Payment-Considerations)
+<br/>
+Continue to [Grant Application Guidelines](https://github.com/stacksgov/Stacks-Grant-Launchpad/wiki/Grant-Aplication-Guidelines)
