@@ -49,19 +49,17 @@ Please note:
 
 
 <br/>
-
 <p align="center">
-<img src="https://github.com/stacksgov/Stacks-Grant-Launchpad/blob/master/docs/assets/images/timeline.png" style="width:1300px";>
+<img src="https://user-images.githubusercontent.com/94402722/189541918-9f96254b-cab4-454b-9bcd-e5b5ada797ed.png" style="width:1300px";>
 </p>
-
 <br/>
 
 | **Cohort** | **A** Date | **B** Date  | **C** Date | **D** Date  | 
 | :-- | :--:| :--:| :--:| :--:| 
 | **Cohort: 18**     | 8/8/2022 | 9/03/2022 | 9/11/2022 | 9/30/2022
-| **Cohort: 19-20**     | 9/11/2022 | 10/22/2022 | 10/23/2022 | 11/11/2022 
-| **Cohort: 21**     | 10/30/2022 | 12/03/2022 | 12/04/2022 | 12/23/2022 
-
+| **Cohort: 19-20**     | 9/11/2022 | 11/4/2022 | 11/5/2022 | 11/25/2022 
+| **Cohort: 21**     | 11/5/30/2022 | 1/6/2023 | 1/7/2023 | 1/27/2023 
+| **Cohort: 22**     | 1/7/2023 | 3/10/2023 | 3/11/2023 | 3/31/2023 
 
 ### Project Lead Responsibilities
 ---
