@@ -1,5 +1,5 @@
 - [Introduction](https://github.com/stacksgov/Stacks-Grant-Launchpad/wiki)
-- [Grant Process & Application Review Schedule](https://github.com/stacksgov/Stacks-Grant-Launchpad/wiki/Process)
+- [Grant Process & Review Schedule](https://github.com/stacksgov/Stacks-Grant-Launchpad/wiki/Process)
 - [Grant Application Guidelines](https://github.com/stacksgov/Stacks-Grant-Launchpad/wiki/Grant-Aplication-Guidelines)
 - [Applicant & Payment Considerations](https://github.com/stacksgov/Stacks-Grant-Launchpad/wiki/Applicant-&-Payment-Considerations)
 - [Deliverable Delivery Guidelines](https://github.com/stacksgov/Stacks-Grant-Launchpad/wiki/Deliverable-Delivery-Guidelines)
