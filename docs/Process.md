@@ -63,5 +63,5 @@ Please note:
 | **Cohort: 22**     | 1/7/2023 | 3/10/2023 | 3/11/2023 | 3/31/2023 
 
 <br/>
-Continue to [Grant Application Guidelines](https://github.com/stacksgov/Stacks-Grant-Launchpad/wiki/Grant-Aplication-Guidelines)
 <br/>
+Continue to [Grant Application Guidelines](https://github.com/stacksgov/Stacks-Grant-Launchpad/wiki/Grant-Aplication-Guidelines)
