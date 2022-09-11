@@ -61,3 +61,5 @@ As part of our commitment to promoting a user-owned internet, The Stacks Open In
   - [Stacks.org](https://stacks.org/)
   - [Stacks Foundation Blog](https://stacks.org/blog)
   - [Stacks Foundation Twitter](https://twitter.com/StacksOrg)
+
+Continue to [Grant Process](Grant-Process)
