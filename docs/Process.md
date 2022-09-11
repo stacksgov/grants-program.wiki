@@ -1,7 +1,6 @@
 ## Process
----
+--
 
-> 
 ### Grant Phases
 
 #### A. Application Review Phase
