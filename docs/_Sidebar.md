@@ -8,7 +8,7 @@
   - [Application Review Phase Schedule](https://github.com/stacksgov/Stacks-Grant-Launchpad/wiki/Process#application-review-phase-schedule)
 - [Grant Application Guidelines](https://github.com/stacksgov/Stacks-Grant-Launchpad/wiki/Grant-Aplication-Guidelines)
 - [Applicant & Payment Considerations](https://github.com/stacksgov/Stacks-Grant-Launchpad/wiki/Applicant-&-Payment-Considerations)
-- [Deliverable Delivery Guidelines](Process#milestone--final-deliverable-delivery-guidelines)
+- [Deliverable Delivery Guidelines](https://github.com/stacksgov/Stacks-Grant-Launchpad/wiki/Deliverable-Delivery-Guidelines)
   - [Submission](Process#submission)
   - [Content](Process#content)
   - [License](Process#license)
