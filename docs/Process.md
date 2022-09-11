@@ -70,3 +70,4 @@ When you submit an application, you are considered the applicant or Project Lead
 - The STX wallet address and memo the Project Lead provides in the original project application will be associated with the contract and cannot be changed. 
 - Additionally, this address will be the sole wallet to receive funds for the project.
 
+Continue to [Milestone & Final Deliverable Delivery Guidelines](https://github.com/stacksgov/Stacks-Grant-Launchpad/wiki/Process)
