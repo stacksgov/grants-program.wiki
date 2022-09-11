@@ -6,7 +6,7 @@
     - [C. Milestone Deliverable Phase](https://github.com/stacksgov/Stacks-Grant-Launchpad/wiki/Process#c-milestone-phase)
     - [D. Final Deliverable Phase](https://github.com/stacksgov/Stacks-Grant-Launchpad/wiki/Process#d-final-deliverable-phase)
   - [Application Review Phase Schedule](https://github.com/stacksgov/Stacks-Grant-Launchpad/wiki/Process#application-review-phase-schedule)
-- [Grant Application Guidelines](url)
+- [Grant Application Guidelines](https://github.com/stacksgov/Stacks-Grant-Launchpad/wiki/Grant-Aplication-Guidelines)
 - [Applicant & Payment Considerations](https://github.com/stacksgov/Stacks-Grant-Launchpad/wiki/Applicant-&-Payment-Considerations)
 - [Deliverable Delivery Guidelines](Process#milestone--final-deliverable-delivery-guidelines)
   - [Submission](Process#submission)
