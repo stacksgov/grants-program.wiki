@@ -62,13 +62,5 @@ Please note:
 | **Cohort: 21**     | 11/5/30/2022 | 1/6/2023 | 1/7/2023 | 1/27/2023 
 | **Cohort: 22**     | 1/7/2023 | 3/10/2023 | 3/11/2023 | 3/31/2023 
 
-### Project Lead Responsibilities
----
-When you submit an application, you are considered the applicant or Project Lead. Before you submit, its worth better understanding the responsibilities that come with that role:
-- While a project may have several project team members, a project can only have one Project Lead. 
-- The Project Lead will need to verify their identity (using a third party KYC service) and sign a contract.
-- The Project Lead will need to provide tax documentation in the form of a completed 1099, and/or 8ben, fw8ben depending on their home domicile.
-- The STX wallet address and memo the Project Lead provides in the original project application will be associated with the contract and cannot be changed. 
-- Additionally, this address will be the sole wallet to receive funds for the project.
 
-Continue to [Milestone & Final Deliverable Delivery Guidelines](https://github.com/stacksgov/Stacks-Grant-Launchpad/wiki/Process)
+Continue to [Applicant & Payment Considerations](https://github.com/stacksgov/Stacks-Grant-Launchpad/wiki/Applicant-&-Payment-Considerations)
