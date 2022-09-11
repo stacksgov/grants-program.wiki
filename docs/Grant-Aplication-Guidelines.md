@@ -43,6 +43,8 @@ Before submitting your application, ask yourself the following questions:
 - **DOES YOUR GRANT** : Have any potential risks? If so, have you identified them and helped us understand how you plan to overcome those risks?
   - Risks could be related to team, security, technological dependencies, and/or market readiness.
 
-</br>
+<br/>
 
-Continue to [Applicant & Payment Considerations](https://github.com/stacksgov/Stacks-Grant-Launchpad/wiki/Applicant-&-Payment-Considerations)
+## Continue to:
+
+[Applicant & Payment Considerations](https://github.com/stacksgov/Stacks-Grant-Launchpad/wiki/Applicant-&-Payment-Considerations)
