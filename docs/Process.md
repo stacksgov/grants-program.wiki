@@ -64,3 +64,4 @@ Please note:
 
 <br/>
 Continue to [Grant Application Guidelines](https://github.com/stacksgov/Stacks-Grant-Launchpad/wiki/Grant-Aplication-Guidelines)
+<br/>
