@@ -289,3 +289,10 @@ In no event and under no legal theory shall the Foundation be liable to You for 
 ### Indemnification
 
 The Grantee shall indemnify, defend, and hold the Foundation and its officers, agents, employees, and affiliates harmless from and against all claims, causes of action, damages, fines, third-party claims, penalties, losses, expenses, costs (including reasonable attorney’s fees), and liabilities the Foundation incurs which relate to or arise out of any breach of this Agreement by Grantee or of any express or implied representation or warranty by Grantee, or any negligent or willful acts or omissions of Grantee or its Personnel.
+
+
+<br/>
+
+## Continue to:
+[Frequently Asked Questions](https://github.com/stacksgov/Stacks-Grant-Launchpad/wiki/Frequently-Asked-Questions)
+
