@@ -1,12 +1,4 @@
-
-- [Grant Requirements](#grant-requirements)
-  - [Grant Application Expectations](#grant-application-expectations)
-  - [Grant Application Suggestions](#grant-application-suggestions)
-  - [Great Lead Responsibilities](#great-lead-responsibilities)
-----
-
 # Grant Requirements
-
 
 - All code produced as part of a grant funded by the Stacks Foundation must be **open-sourced**, and it must also not rely on closed-source software for full functionality. **We prefer [Apache 2.0](https://www.apache.org/licenses/LICENSE-2.0.html), but [GPLv3](https://www.gnu.org/licenses/gpl-3.0.en.html[), [MIT](https://mit-license.org/) or Unlicensed are also acceptable.**
 - Individuals and teams must finish one grant before applying for another one.
@@ -53,18 +45,4 @@ Before submitting your application, ask yourself the following questions:
 
 </br>
 
-## Great Lead Responsibilities
-
----
-
-When you submit an application, you are considered the applicant or Grant Lead. Before you submit, its worth better understanding the responsiblities that come with that role:
-
-- While a Grant may have several team members, a grant can only have one Grant Lead.
-- The Grant Lead will need to verify their identity (using a third party KYC service) and sign a contract.
-- The Grant Lead will need to provide tax documentation in the form of a completed 1099, and/or 8ben, fw8ben depending on their home domicile.
-- The STX wallet address and memo the Grant Lead provides upon application approval will be associated with the contract and cannot be changed.
-- Additionally, this address will be the sole wallet to receive funds for the grant.
-
-</br>
-
-Continue to [Funding Streams Details](Funding-Streams-Details)
+Continue to [Applicant & Payment Considerations](https://github.com/stacksgov/Stacks-Grant-Launchpad/wiki/Applicant-&-Payment-Considerations)
