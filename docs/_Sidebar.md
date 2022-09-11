@@ -6,7 +6,7 @@
     - [C. Milestone Deliverable Phase](https://github.com/stacksgov/Stacks-Grant-Launchpad/wiki/Process#c-milestone-phase)
     - [D. Final Deliverable Phase](Process#d-final-deliverable-phase)
     - [Application Review Phase Schedule](https://github.com/stacksgov/Stacks-Grant-Launchpad/wiki/Process#application-review-phase-schedule)
-- [Milestone & Final Deliverable Delivery Guidelines](Process#milestone--final-deliverable-delivery-guidelines)
+- [Deliverable Delivery Guidelines](Process#milestone--final-deliverable-delivery-guidelines)
   - [Submission](Process#submission)
   - [Content](Process#content)
   - [License](Process#license)
