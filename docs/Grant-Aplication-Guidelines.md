@@ -5,7 +5,7 @@
 - Only repeat grantees are allowed to apply for grants over $25k.
 - Lastly, we do not fund grants that actively encourage gambling, illicit trade, money laundering, or criminal activities in general.
 
-In addition to the information provided on your application, note that all deliverables associated with your grant will need to comply with our [Milestone & Final Deliverable Delivery Guidelines](link)
+In addition to the information provided on your application, note that all deliverables associated with your grant will need to comply with our [Milestone & Final Deliverable Delivery Guidelines](https://github.com/stacksgov/Stacks-Grant-Launchpad/wiki/Deliverable-Delivery-Guidelines)
 
 Finally, we take licensing and the right of all teams in and outside the ecosystem to be recognized for their work very seriously. Using others' work with no attribution or indication that this was not your own work as part of a milestone delivery **will lead to immediate termination**. Please reach out to us before submitting if you have any doubts on how to comply with a specific license and we'll be happy to help.
 
