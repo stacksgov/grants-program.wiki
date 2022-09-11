@@ -48,12 +48,14 @@ As part of our commitment to promoting a user-owned internet, The Stacks Open In
 |           [Telegram](https://t.me/BlockstackUpdate)           |         [ Reddit](https://www.reddit.com/r/stacks/)         |          [YouTube](https://www.youtube.com/c/Blockstack)          |   [Calendar](https://community.stacks.org/events#calendar)    |
 
 - [Stacks Github](https://github.com/stacks-network)
+- [Stacks Docs](https://docs.stacks.co/docs/intro)
+- [Become a Stacks Dev](https://start.stacks.org/)
 - [Community Telegram](https://t.me/StacksChat)
 
 <img src="https://github.com/stacksgov/Stacks-Grant-Launchpad/raw/master/docs/assets/images/stacks-governance.png?s=50" width="250">
 
 - [Stacks Governance Resources](https://github.com/stacksgov/resources#stacks-governance---resources)
-- [Stacks Improvment Proposals](b.com/stacksgov/sips#stacks-improvement-proposals-sips)
+- [Stacks Improvement Proposals](https://github.com/stacksgov/sips)
 - [Stacks Residence Program](https://github.com/stacksgov/residence-program)
 
 <img src="https://github.com/stacksgov/Stacks-Grant-Launchpad/raw/master/docs/assets/images/stacks-foundation.png?s=50" width="250">
@@ -62,4 +64,7 @@ As part of our commitment to promoting a user-owned internet, The Stacks Open In
   - [Stacks Foundation Blog](https://stacks.org/blog)
   - [Stacks Foundation Twitter](https://twitter.com/StacksOrg)
 
-Continue to [Grant Process](https://github.com/stacksgov/Stacks-Grant-Launchpad/wiki/Process)
+<br/>
+
+## Continue to:
+[Grant Process](https://github.com/stacksgov/Stacks-Grant-Launchpad/wiki/Process)
