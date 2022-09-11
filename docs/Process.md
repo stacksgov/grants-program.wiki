@@ -1,8 +1,6 @@
 ## Process
---
 
 ### Grant Phases
-
 #### A. Application Review Phase
 The Application Review Phase consists of the following steps:
 - Before submitting an application read this document in its entirety, study project applications with a similar mission in the Program Applications Github repo, and build a relationship with the Stacks community on the Stacks Discord server.
@@ -32,7 +30,7 @@ The Final Deliverable Phase works just like a Milestone Phase. At the conclusion
 <br/>
 
 ### Application Review Phase Schedule
----
+
 Applications are reviewed in **Cohorts**. Each Cohort consists of four **Sections**:
 -   **A** : Applications Open
 -   **B** : Applications Close
@@ -64,5 +62,5 @@ Please note:
 <br/>
 
 ## Continue to:
----
+
 [Grant Application Guidelines](https://github.com/stacksgov/Stacks-Grant-Launchpad/wiki/Grant-Aplication-Guidelines)
