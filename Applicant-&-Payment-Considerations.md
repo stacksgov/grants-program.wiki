@@ -8,4 +8,4 @@ When you submit an application for a grant, you are considered the Applicant. Be
 - Additionally, this address will be the sole wallet to receive funds for the grant. The Applicant will be responsible for disbursing funds to the other team members and the Stacks Foundation is not responsible for mediating payment disputes between an Applicant and other team members.
 
 
-Continue to [Grant Application Guidelines](https://github.com/stacksgov/Stacks-Grant-Launchpad/wiki/Grant-Aplication-Guidelines#grant-application-guidelines)
+Continue to [Deliverable Delivery Guidelines](url)
