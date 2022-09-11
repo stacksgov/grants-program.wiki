@@ -13,7 +13,7 @@ The Application Review Phase consists of the following steps:
 - Receive informal feedback received from the community on your application via comments on your Github issue.
 - Revise your application based on the feedback you receive.
 - Wait for the formal review and determinations for your funding round to be announced.
-> For additional details, see [Application Review Phase Schedule](application-review-phase-schedule)
+> For additional details, see [Application Review Phase Schedule](https://github.com/stacksgov/Stacks-Grant-Launchpad/wiki/Process#application-review-phase-schedule)
 #### B. Onboarding Phase
 The Onboarding Phase consists of the following steps:
 - Project Lead verifies identity using a third-party KYC service.
