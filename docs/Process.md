@@ -2,7 +2,7 @@
 ---
 
 > 
-### Project Phases
+### Grant Phases
 
 #### A. Application Review Phase
 The Application Review Phase consists of the following steps:
