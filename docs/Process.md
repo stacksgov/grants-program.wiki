@@ -33,11 +33,7 @@ The Final Deliverable Phase works just like a Milestone Phase. At the conclusion
 <br/>
 
 ### Application Review Phase Schedule
-Applications are reviewed in **Groups**.  Groups are broken up into two types: 
-- Applications (under) <$25k
-- Applications (over) >$25k
-
-Each Group consists of four **Sections**:
+Applications are reviewed in **Cohorts**. Each Cohort consists of four **Sections**:
 -   **A** : Applications Open
 -   **B** : Applications Close
 -   **C** : Application Review Committee (2 weeks)
@@ -46,6 +42,8 @@ Each Group consists of four **Sections**:
 <br/>
 
 Please note:
+- During Sections **A** and **B**, applications will be labeled, *Grant Status: Application On Deck*.
+- During Sections **C** and **D**, applications will be labeled, *Grant Status: Application In Review*.
 - Applications may be rejected during any Section of the Application Review Phase. 
 - Applications will only be approved during the final Section of the Application Review Phase.
 
