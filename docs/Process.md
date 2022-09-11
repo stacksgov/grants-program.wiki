@@ -33,6 +33,7 @@ The Final Deliverable Phase works just like a Milestone Phase. At the conclusion
 <br/>
 
 ### Application Review Phase Schedule
+---
 Applications are reviewed in **Cohorts**. Each Cohort consists of four **Sections**:
 -   **A** : Applications Open
 -   **B** : Applications Close
