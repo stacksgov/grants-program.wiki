@@ -154,6 +154,7 @@ https://www.okcoin.com/bitcoinodyssey
 Clarity Universe is the hub for all things related to learning Clarity, the most expressive and secure language for writing smart contracts secured by Bitcoin.</br> Find courses, key resources, and job opportunities.</br>
 https://clarity-lang.org/universe
 
-</br>
+<br/>
 
-Continue to [Stacks Foundation Grants Program Terms and Conditions](https://github.com/stacksgov/Stacks-Grant-Launchpad/wiki/Terms-and-Conditions)
+## Continue to:
+[Stacks Foundation Grants Program Terms and Conditions](https://github.com/stacksgov/Stacks-Grant-Launchpad/wiki/Terms-and-Conditions)
