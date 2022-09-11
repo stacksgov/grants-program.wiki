@@ -1,7 +1,7 @@
 ## Applicant & Payment Considerations
 
 ### Applicant Responsibilities
----
+
 When you submit an application for a grant, you are considered the Applicant. Before submitting, its worth better understanding the responsibilities that come with that role:
 - While a grant may have several team members, a grant can only have one Applicant. 
 - The Applicant will need to verify their identity (using Passbase, a third party KYC service) and sign a contract (using DocuSign).
