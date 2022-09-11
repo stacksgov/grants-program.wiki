@@ -56,17 +56,16 @@ Please note:
 
 <br/>
 
-| **Application Group** | **A** Date | **B** Date  | **C** Date | **D** Date  | 
+| **Cohort** | **A** Date | **B** Date  | **C** Date | **D** Date  | 
 | :--: | :--:| :--:| :--:| :--:| 
-| **Q3-A**     | n/a | n/a | n/a | n/a
-| **Q3-B**     | 8/8/2022 | 9/03/2022 | 9/04/2022 | 9/23/2022
-| **Q4-A**     | 9/11/2022 | 10/22/2022 | 10/23/2022 | 11/11/2022 
-| **Q4-B**     | 10/30/2022 | 12/03/2022 | 12/04/2022 | 12/23/2022 
+| **Cohort: 18**     | 8/8/2022 | 9/03/2022 | 9/11/2022 | 9/30/2022
+| **Cohort: 19-20**     | 9/11/2022 | 10/22/2022 | 10/23/2022 | 11/11/2022 
+| **Cohort: 21**     | 10/30/2022 | 12/03/2022 | 12/04/2022 | 12/23/2022 
 
 
-### Project Lead Responsiblities
+### Project Lead Responsibilities
 ---
-When you submit an application, you are considered the applicant or Project Lead. Before you submit, its worth better understanding the responsiblities that come with that role:
+When you submit an application, you are considered the applicant or Project Lead. Before you submit, its worth better understanding the responsibilities that come with that role:
 - While a project may have several project team members, a project can only have one Project Lead. 
 - The Project Lead will need to verify their identity (using a third party KYC service) and sign a contract.
 - The Project Lead will need to provide tax documentation in the form of a completed 1099, and/or 8ben, fw8ben depending on their home domicile.
