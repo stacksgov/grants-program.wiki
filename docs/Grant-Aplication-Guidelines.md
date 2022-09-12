@@ -1,11 +1,19 @@
+
+- [Grant Requirements](#grant-requirements)
+  - [Grant Application Expectations](#grant-application-expectations)
+  - [Grant Application Suggestions](#grant-application-suggestions)
+  - [Great Lead Responsibilities](#great-lead-responsibilities)
+----
+
 # Grant Requirements
+
 
 - All code produced as part of a grant funded by the Stacks Foundation must be **open-sourced**, and it must also not rely on closed-source software for full functionality. **We prefer [Apache 2.0](https://www.apache.org/licenses/LICENSE-2.0.html), but [GPLv3](https://www.gnu.org/licenses/gpl-3.0.en.html[), [MIT](https://mit-license.org/) or Unlicensed are also acceptable.**
 - Individuals and teams must finish one grant before applying for another one.
 - Only repeat grantees are allowed to apply for grants over $25k.
 - Lastly, we do not fund grants that actively encourage gambling, illicit trade, money laundering, or criminal activities in general.
 
-In addition to the information provided on your application, note that all deliverables associated with your grant will need to comply with our [Milestone & Final Deliverable Delivery Guidelines](https://github.com/stacksgov/Stacks-Grant-Launchpad/wiki/Deliverable-Delivery-Guidelines)
+In addition to the information provided on your application, note that all deliverables associated with your grant will need to comply with our [Milestone & Final Deliverable Delivery Guidelines](link)
 
 Finally, we take licensing and the right of all teams in and outside the ecosystem to be recognized for their work very seriously. Using others' work with no attribution or indication that this was not your own work as part of a milestone delivery **will lead to immediate termination**. Please reach out to us before submitting if you have any doubts on how to comply with a specific license and we'll be happy to help.
 
@@ -43,8 +51,20 @@ Before submitting your application, ask yourself the following questions:
 - **DOES YOUR GRANT** : Have any potential risks? If so, have you identified them and helped us understand how you plan to overcome those risks?
   - Risks could be related to team, security, technological dependencies, and/or market readiness.
 
-<br/>
+</br>
 
-## Continue to:
+## Great Lead Responsibilities
 
-[Applicant & Payment Considerations](https://github.com/stacksgov/Stacks-Grant-Launchpad/wiki/Applicant-&-Payment-Considerations)
+---
+
+When you submit an application, you are considered the applicant or Grant Lead. Before you submit, its worth better understanding the responsiblities that come with that role:
+
+- While a Grant may have several team members, a grant can only have one Grant Lead.
+- The Grant Lead will need to verify their identity (using a third party KYC service) and sign a contract.
+- The Grant Lead will need to provide tax documentation in the form of a completed 1099, and/or 8ben, fw8ben depending on their home domicile.
+- The STX wallet address and memo the Grant Lead provides upon application approval will be associated with the contract and cannot be changed.
+- Additionally, this address will be the sole wallet to receive funds for the grant.
+
+</br>
+
+Continue to [Funding Streams Details](Funding-Streams-Details)

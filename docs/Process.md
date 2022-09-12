@@ -1,6 +1,9 @@
 ## Process
+---
 
-### Grant Phases
+> 
+### Project Phases & Payment Schedule
+
 #### A. Application Review Phase
 The Application Review Phase consists of the following steps:
 - Before submitting an application read this document in its entirety, study project applications with a similar mission in the Program Applications Github repo, and build a relationship with the Stacks community on the Stacks Discord server.
@@ -10,7 +13,7 @@ The Application Review Phase consists of the following steps:
 - Receive informal feedback received from the community on your application via comments on your Github issue.
 - Revise your application based on the feedback you receive.
 - Wait for the formal review and determinations for your funding round to be announced.
-> For additional details, see [Application Review Phase Schedule](https://github.com/stacksgov/Stacks-Grant-Launchpad/wiki/Process#application-review-phase-schedule)
+> For additional details, see [Application Review Phase Schedule](application-review-phase-schedule)
 #### B. Onboarding Phase
 The Onboarding Phase consists of the following steps:
 - Project Lead verifies identity using a third-party KYC service.
@@ -30,8 +33,11 @@ The Final Deliverable Phase works just like a Milestone Phase. At the conclusion
 <br/>
 
 ### Application Review Phase Schedule
+Applications are reviewed in **Groups**.  Groups are broken up into two types: 
+- Applications (under) <$25k
+- Applications (over) >$25k
 
-Applications are reviewed in **Cohorts**. Each Cohort consists of four **Sections**:
+Each Group consists of four **Sections**:
 -   **A** : Applications Open
 -   **B** : Applications Close
 -   **C** : Application Review Committee (2 weeks)
@@ -40,27 +46,32 @@ Applications are reviewed in **Cohorts**. Each Cohort consists of four **Section
 <br/>
 
 Please note:
-- During Sections **A** and **B**, applications will be labeled, *Grant Status: Application On Deck*.
-- During Sections **C** and **D**, applications will be labeled, *Grant Status: Application In Review*.
 - Applications may be rejected during any Section of the Application Review Phase. 
 - Applications will only be approved during the final Section of the Application Review Phase.
 
 
 <br/>
+
 <p align="center">
-<img src="https://user-images.githubusercontent.com/94402722/189541918-9f96254b-cab4-454b-9bcd-e5b5ada797ed.png" style="width:1300px";>
+<img src="https://github.com/stacksgov/Stacks-Grant-Launchpad/blob/master/docs/assets/images/timeline.png" style="width:1300px";>
 </p>
-<br/>
-
-| **Cohort** | **A** Date | **B** Date  | **C** Date | **D** Date  | 
-| :-- | :--:| :--:| :--:| :--:| 
-| **Cohort: 18**     | 8/8/2022 | 9/03/2022 | 9/11/2022 | 9/30/2022
-| **Cohort: 19-20**     | 9/11/2022 | 11/4/2022 | 11/5/2022 | 11/25/2022 
-| **Cohort: 21**     | 11/5/30/2022 | 1/6/2023 | 1/7/2023 | 1/27/2023 
-| **Cohort: 22**     | 1/7/2023 | 3/10/2023 | 3/11/2023 | 3/31/2023 
 
 <br/>
 
-## Continue to:
+| **Application Group** | **A** Date | **B** Date  | **C** Date | **D** Date  | 
+| :--: | :--:| :--:| :--:| :--:| 
+| **Q3-A**     | n/a | n/a | n/a | n/a
+| **Q3-B**     | 8/8/2022 | 9/03/2022 | 9/04/2022 | 9/23/2022
+| **Q4-A**     | 9/11/2022 | 10/22/2022 | 10/23/2022 | 11/11/2022 
+| **Q4-B**     | 10/30/2022 | 12/03/2022 | 12/04/2022 | 12/23/2022 
 
-[Grant Application Guidelines](https://github.com/stacksgov/Stacks-Grant-Launchpad/wiki/Grant-Aplication-Guidelines)
+
+### Project Lead Responsiblities
+---
+When you submit an application, you are considered the applicant or Project Lead. Before you submit, its worth better understanding the responsiblities that come with that role:
+- While a project may have several project team members, a project can only have one Project Lead. 
+- The Project Lead will need to verify their identity (using a third party KYC service) and sign a contract.
+- The Project Lead will need to provide tax documentation in the form of a completed 1099, and/or 8ben, fw8ben depending on their home domicile.
+- The STX wallet address and memo the Project Lead provides in the original project application will be associated with the contract and cannot be changed. 
+- Additionally, this address will be the sole wallet to receive funds for the project.
+
