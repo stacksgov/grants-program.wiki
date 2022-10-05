@@ -1,14 +1,24 @@
 # Milestone & Final Deliverable Delivery Guidelines
 
-These are the guidelines to be followed for milestone and final deliverables submitted for evaluation.
+>Page under construction
+
+<!---
+
+</br>
+
+>These are the guidelines to be followed for all milestone and final deliverables submitted for evaluation.
+
+</br>
 
 ## Submission
 
 Once an application is approved additional GitHub issues will be made and associated to the original application issue.  Details of this process are still being developed and will be added to this document when they are complete.
 
+</br>
+
 ## Invoice
 
-Although a milestone needs to be reviewed and accepted, you can already submit your invoice through [this form](https://docs.google.com/forms/d/e/1FAIpQLSfmNYaoCgrxyhzgoKQ0ynQvnNRoTmgApz9NrMp-hd8mhIiO0A/viewform).
+Although a milestone needs to be reviewed and accepted, you can already submit your invoice through this form.
 
 ## Content
 
@@ -107,6 +117,8 @@ Please add any additional comments that you consider relevant for the evaluation
 
 </br>
 
-### Continue to:
+--->
+
+### Continue to:<!-- omit in toc -->
 ---
 [Awarded Grants](05-Awarded-Grants)

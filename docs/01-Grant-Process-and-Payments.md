@@ -8,7 +8,7 @@
 <br/>
 
 #### A. Application Review Phase
-> Before submitting an application read this document in its entirety, study grant applications with a similar mission in the [Stacks Grant Launchpad](https://github.com/stacksgov/Stacks-Grant-Launchpad/issues) repo, and build a relationship with the Stacks community by commenting on open and/or previous grant application on the Stacks Discord server.
+> Before submitting an application: Please read this document in its entirety, study grant applications with a similar mission in the [Stacks Grant Launchpad](https://github.com/stacksgov/Stacks-Grant-Launchpad/issues) repo, and build a relationship with the Stacks community by commenting on open and/or previous grant application on the Stacks Discord server.
   
 The Application Phase consists of the following steps:
 
@@ -18,7 +18,7 @@ The Application Phase consists of the following steps:
 - If needed, revise your application based on the feedback you receive.
 - Wait for the formal "Grant Review Committee" phase to conclude and receive your formal determination.  
   - Please note, applications can be denied at any point during the review process.  However, applications will only be approved at the conclusion of the "Grant Review Committee" phase.
-> For additional details, see [Application Review Phase Schedule](application-review-phase-schedule)
+> For additional details, see [Application Review Schedule](#application-review-schedule)
 
 <br/>
 
@@ -44,7 +44,7 @@ The Final Deliverable Phase works just like a Milestone Phase. At the conclusion
   
 <br/>
 
-### Application Review Phase Schedule
+### Application Review Schedule
 Applications are reviewed in **Cohorts**. Each Cohort consists of four **Sections**:
 -   **A** : Applications Open
 -   **B** : Applications Close
@@ -77,6 +77,42 @@ Please note:
 
 </br>
 
-### Continue to:
+---
+
+</br>
+
+### Payments
+
+</br>
+
+#### Payment Quantity, Milestone Quantity, & Payment Sizing
+
+</br>
+
+| **PROJECT BUDGET** | **NUMBER OF PAYMENTS** |  **NUMBER OF MILESTONES** | **% OF BUDGET PER PAYMENT** 
+| :-- | :--:| :--:| --:
+| $0 to $9,999 | 2 | 0 | 50% 
+| $10k to $24,999 | 3 | 1 | 33.3% 
+| $25k to $59,999 | 4 | 2 | 25% 
+| $60k to $99,999 | 5 | 3 | 20% 
+| $100k to $149,999 | 6 | 4 | 16.6% 
+| $150k to $250k | 8 | 6 | 12.5% 
+| Residents, Chapters, Direct Investments over $250k | 12 | 10 | 8.3% 
+|
+
+
+</br>
+
+#### Payment Notes
+1. Please note that while the total project budget is requested for in U.S. Dollars (USD) all payments are made in Stacks (STX).
+2. The quantity of STX disbursed with each payment is calculated using a 7-day trailing average from the time each payment is approved. Quantities can be confirmed [here](https://grants.stacks.org/stacks-payment-converter)
+3. All payments are disbursed at the successful **conclusion** of each project phase, as outlined above.
+4. All payments will be disbursed within 20 days of each successfully completed project phase.
+
+
+</br>
+
+
+### Continue to:<!-- omit in toc -->
 ---
 [Funding Stream Details](02-Funding-Stream-Details)
