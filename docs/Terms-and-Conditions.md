@@ -22,10 +22,13 @@
 - [18.  Severability](#18--severability)
 - [19.  Modification of Grant Terms](#19--modification-of-grant-terms)
 
+<br/>
 
 By participating in the Stacks Open Internet Foundation Grant Program, you acknowledge and accept the​ terms and conditions​ of the Stacks Open Internet Foundation for the grant application (the "Terms and Conditions", the "Grant Terms", or the “Agreement”).
 
 * * * * *
+
+<br/>
 
 These Terms and Conditions are entered into by and between the Stacks Open Internet Foundation (henceforth "We" or "the Foundation") and you as an applicant for the technical grant for software development, research and/or the production of software documentation and technical education material as specified in Guidelines for Stacks Foundation projects (henceforth "You" or “Grantee”) (each also a "Party" and together the "Parties"). Please read these Terms and Conditions carefully. By completing a project application on grants.stacks.org, You confirm that You have read these Terms and Conditions and that You agree to be bound by them.
 
@@ -79,11 +82,14 @@ If You are submitting an application for a Grant, You represent and warrant that
 
 If you are pursuing a technical grant, you have a sufficient technical understanding of blockchain-based protocols (including the Stacks Blockchain), and blockchain technology in general to understand these Grant Terms and to appreciate the risks and implications of accepting Stacks Open Internet Foundation Grant Program and conducting development work with respect to the Stacks Blockchain;
 You understand and agree that Stacks Open Internet Foundation Grant Program (i) are intended to be and will only be used in connection with development work in connection with the proposed project for the Stacks ecosystem, (ii) will not be used for any other purpose, including for speculative purposes, and (iii) confers no rights of any form with respect to the Foundation or its corporate affiliates, including, but not limited to, any voting, distribution, redemption, liquidation, proprietary (including all forms of intellectual property), or other financial or legal rights;
+<br/>
 Your acceptance of Stacks Open Internet Foundation Grant Program complies with applicable laws and regulations in your jurisdiction, including, but not limited to, (i) legal capacity and any other applicable legal requirements in your jurisdiction for accepting Stacks Open Internet Foundation Grant Program, and entering into contracts with us, (ii) any foreign exchange or regulatory restrictions applicable to such acceptance of Stacks Open Internet Foundation Grant Program, and (iii) any governmental or other consents that may need to be obtained;
 If you are accepting Stacks Open Internet Foundation Grant Program on behalf of any entity, (i) you are authorized to accept these Grant Terms and to act on such entity’s behalf, (ii) such entity will be responsible for breach of these Grant Terms by you or any other employee or agent of such entity (references to “you” in these Grant Terms refer to you and such entity, jointly), and (iii) such entity is duly organized and validly existing under the applicable laws of the jurisdiction of its organization.
+<br/>
 You hereby certify that you are not (i) a citizen or resident of a geographic area in which use of Stacks Open Internet Foundation Grant Program in connection with development projects for the Stacks ecosystem is prohibited by applicable law, decree, regulation, treaty, or administrative act, (ii) a citizen or resident of, or located in, a geographic area that is subject to U.S. or other applicable sanctions or embargoes, or (iii) an individual, or an individual employed by or associated with an entity, identified on the U.S. Department of Commerce’s Denied Persons or Entity List, the U.S. Department of Treasury’s Specially Designated Nationals or Blocked Persons Lists, or the U.S. Department of State’s Debarred Parties List. You hereby represent and agree that if your country of residence or other circumstances change such that the above representations are no longer accurate, you will immediately notify the Foundation and cease using any Grant Amount. 
 You will not use Stacks Open Internet Foundation Grant Program or the Stacks blockchain in connection with any activity that violates applicable laws in any relevant jurisdiction, including, but not limited to, use of Stacks Open Internet Foundation Grant Program or the Stacks blockchain in connection with transactions that violate U.S. federal or state securities or commodity laws; and
 TO THE FULLEST EXTENT PERMITTED BY APPLICABLE LAW AND EXCEPT AS OTHERWISE SPECIFIED HEREIN, STACKS OPEN INTERNET FOUNDATION GRANT PROGRAM ARE PROVIDED ON AN “AS IS” BASIS WITHOUT WARRANTIES OF ANY KIND.
+<br/>
 You are of legal age to form a binding contract (at least 18 years old in most jurisdictions).
 You have the right, full power and authority to enter into these Terms and Conditions, to exercise your rights and perform your obligations under these Terms and Conditions and in doing so will not violate any other agreement to which You are a Party nor any laws.
 These Terms and Conditions constitutes a legal, valid and binding obligation on You which are enforceable against You in accordance with their terms.
@@ -133,7 +139,7 @@ Milestone Deliverable Phase:
 
 Depending on the size of your project budget, you may need to repeat this step, but in general, a Milestone Phase consists of:
 
-Post a link to the completed work and request a review by completing the correct milestone issue (affiliated with the Grant issue) on Github..  
+Post a link to the completed work and request a review by completing the correct milestone issue (affiliated with the Grant issue) on Github.  
 Allow the Stacks community an opportunity to review and comment on your work verifying it is done as outlined in the project application.  
 Once it is determined the work matches the approved project application your Milestone Payment will be disbursed. 
 
@@ -291,8 +297,3 @@ The validity, interpretation, construction and performance of this Agreement, an
 If any term, clause or provision of these Grant Terms is held unlawful, void or unenforceable, then that term, clause or provision will be severable from these Grant Terms and will not affect the validity or enforceability of any remaining part of that term, clause or provision, or any other term, clause or provision of these Grant Terms.
 ## 19.  Modification of Grant Terms
 We have the right to modify these Grant Terms if we reasonably believe that such modifications are necessary to comply with applicable laws or regulations or to address technical inaccuracies. If we make changes, we will provide notice to you via email to the email address you provide during Registration. The amended Grant Terms will be effective immediately, and your continued use or holding of Grant Amount(s) or any portion thereof you accepted as Stacks Open Internet Foundation Grant Program shall constitute your acceptance of the modified Grant Terms.
-
-
-### Continue to:<!-- omit in toc -->
----
-[Frequently Asked Questions](Frequently-Asked-Questions)
